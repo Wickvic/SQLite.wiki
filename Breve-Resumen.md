@@ -5,6 +5,10 @@ nombre text,
 clave text
 );
 ```
+
+### Comentar
+`/* *\`
+
 ### Insertar registros
 ```
 insert into usuarios(nombre,clave) values ('MarioPerez','Marito');
@@ -67,3 +71,18 @@ select nombre, clave
   from usuarios
   where nombre='Marcelo';
 ```
+
+Actualizacion de registros
+```
+update usuarios set clave='prueba';
+```
+```
+update usuarios set clave='Boca'
+  where nombre='FEDEX';
+```
+```
+ update usuarios set nombre='Marceloduarte', clave='Marce'
+  where nombre='Marcelo';
+```
+
+
